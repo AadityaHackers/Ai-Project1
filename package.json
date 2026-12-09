@@ -1,0 +1,12 @@
+{
+  "name": "marketpulse",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/api"],
+  "scripts": {
+    "dev:api": "npm run dev --workspace @marketpulse/api",
+    "start:api": "npm run start --workspace @marketpulse/api",
+    "test": "npm run test --workspace @marketpulse/api"
+  },
+  "engines": { "node": ">=20.0.0", "npm": ">=10.0.0" }
+}
